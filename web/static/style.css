@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+h1 {
+    color: #333;
+}
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+td, th {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+.btn {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background: #c0392b;
+}
